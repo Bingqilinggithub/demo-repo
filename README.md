@@ -1,6 +1,6 @@
 # Title
 
-This text is **bold**
+This word is **bold**
 
 This is a quote "haha" >-anonymous
 
